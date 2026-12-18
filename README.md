@@ -16,7 +16,7 @@ https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations
 
 Files used: `articles.csv`, `customers.csv`, `transactions_train.csv` (105,542 articles, 1,371,980 customers, 31,788,324 purchases, 20 Sep 2018 to 22 Sep 2020).
 
-The data is not included in this repository because of its size and Kaggle's competition rules. Download it from the link above.
+The data is not included in this repository because of its size and Kaggle's competition rules. To download, it has to be from the link above.
 
 ## Repository structure
 
