@@ -1,0 +1,12 @@
+# data is downloaded from Kaggle, not stored here
+data/
+processed/
+*.csv
+*.zip
+*.parquet
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
